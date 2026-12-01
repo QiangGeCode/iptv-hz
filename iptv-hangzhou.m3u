@@ -4,6 +4,8 @@
 # 4K超高清频道
 ########################################################################################################################
 
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4k.png" group-title="4K超高清", CCTV-4K 超高清
+http://192.168.1.23:4022/rtp/233.50.202.110:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="4K超高清", 浙江卫视超高清
 http://192.168.1.23:4022/rtp/233.50.202.104:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="4K超高清", 湖南卫视超高清
