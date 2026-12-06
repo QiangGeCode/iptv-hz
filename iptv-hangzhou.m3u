@@ -117,19 +117,19 @@ http://192.168.1.23:4022/rtp/233.50.201.159:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="卫视", 浙江卫视
 http://192.168.1.23:4022/rtp/233.50.200.145:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="卫视", 湖南卫视
-http://192.168.1.23:4022/rtp/233.50.200.190:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.103:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视", 北京卫视
-http://192.168.1.23:4022/rtp/233.50.200.179:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.107:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="卫视", 东方卫视
-http://192.168.1.23:4022/rtp/233.50.200.146:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.125:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="卫视", 江西卫视
 http://192.168.1.23:4022/rtp/233.50.200.119:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视", 山东卫视
-http://192.168.1.23:4022/rtp/233.50.200.127:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.105:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="卫视", 深圳卫视
 http://192.168.1.23:4022/rtp/233.50.200.188:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="卫视", 江苏卫视
-http://192.168.1.23:4022/rtp/233.50.200.144:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.106:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/lvyou.png" group-title="卫视", 海南卫视
 http://192.168.1.23:4022/rtp/233.50.200.165:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="卫视", 广东卫视
@@ -137,13 +137,13 @@ http://192.168.1.23:4022/rtp/233.50.201.102:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视", 天津卫视
 http://192.168.1.23:4022/rtp/233.50.200.104:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hebei.png" group-title="卫视", 河北卫视
-http://192.168.1.23:4022/rtp/233.50.200.105:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.140:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="卫视", 安徽卫视
-http://192.168.1.23:4022/rtp/233.50.200.106:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.113:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="卫视", 重庆卫视
 http://192.168.1.23:4022/rtp/233.50.200.114:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="卫视", 湖北卫视
-http://192.168.1.23:4022/rtp/233.50.200.147:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.114:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="卫视", 四川卫视
 http://192.168.1.23:4022/rtp/233.50.200.118:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/henan.png" group-title="卫视", 河南卫视
@@ -155,7 +155,7 @@ http://192.168.1.23:4022/rtp/233.50.200.135:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="卫视", 贵州卫视
 http://192.168.1.23:4022/rtp/233.50.200.139:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视", 辽宁卫视
-http://192.168.1.23:4022/rtp/233.50.200.129:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.141:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="卫视", 黑龙江卫视
 http://192.168.1.23:4022/rtp/233.50.200.189:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="卫视", 云南卫视
@@ -175,13 +175,13 @@ http://192.168.1.23:4022/rtp/233.50.201.59:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png" group-title="卫视", 青海卫视
 http://192.168.1.23:4022/rtp/233.50.200.131:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="卫视", 兵团卫视
-http://192.168.1.23:4022/rtp/233.50.201.72:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.202.44:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png" group-title="卫视", 宁夏卫视
-http://192.168.1.23:4022/rtp/233.50.201.57:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.202.45:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimeng.png" group-title="卫视", 内蒙古卫视
 http://192.168.1.23:4022/rtp/233.50.201.148:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xizang.png" group-title="卫视", 西藏卫视
-http://192.168.1.23:4022/rtp/233.50.201.70:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.202.43:5140?fcc=115.233.40.137:8027
 
 ########################################################################################################################
 # 儿童/卡通 频道 
