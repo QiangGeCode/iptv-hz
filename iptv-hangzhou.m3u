@@ -36,35 +36,35 @@ http://192.168.1.23:4022/rtp/233.50.202.36:5140?fcc=115.233.40.137:8027
 ##########################################################################################################################################################################################################
 
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="央视", CCTV 1 综合
-http://192.168.1.23:4022/rtp/233.50.200.130:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.118:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视", CCTV 2 财经
-http://192.168.1.23:4022/rtp/233.50.200.25:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.119:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="央视", CCTV 3 综艺
-http://192.168.1.23:4022/rtp/233.50.200.107:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.196:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="央视", CCTV 4 中文国际(亚)
 http://192.168.1.23:4022/rtp/233.50.200.101:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="央视", CCTV 5 体育
-http://192.168.1.23:4022/rtp/233.50.200.108:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.197:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="央视", CCTV 5+ 体育赛事
 http://192.168.1.23:4022/rtp/233.50.201.220:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="央视", CCTV 6 电影
-http://192.168.1.23:4022/rtp/233.50.200.109:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.198:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="央视", CCTV 7 国防军事
-http://192.168.1.23:4022/rtp/233.50.200.102:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.120:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="央视", CCTV 8 电视剧
-http://192.168.1.23:4022/rtp/233.50.200.110:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.199:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="央视", CCTV 9 纪录
 http://192.168.1.23:4022/rtp/233.50.201.121:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="央视", CCTV 10 科教
-http://192.168.1.23:4022/rtp/233.50.200.22:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.122:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="央视", CCTV 11 戏曲
 http://192.168.1.23:4022/rtp/233.50.200.132:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="央视", CCTV 12 社会与法
-http://192.168.1.23:4022/rtp/233.50.200.21:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.123:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="央视", CCTV 13 新闻
-http://192.168.1.23:4022/rtp/233.50.200.111:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.246:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="央视", CCTV 14 少儿
-http://192.168.1.23:4022/rtp/233.50.200.103:5140?fcc=115.233.40.137:8027
+http://192.168.1.23:4022/rtp/233.50.201.124:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="央视", CCTV 15 音乐
 http://192.168.1.23:4022/rtp/233.50.200.133:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视", CCTV 16 奥林匹克
