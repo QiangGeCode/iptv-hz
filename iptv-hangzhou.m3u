@@ -26,9 +26,9 @@ http://192.168.1.23:4022/rtp/233.50.202.101:5140?fcc=115.233.40.137:8027
 http://192.168.1.23:4022/rtp/233.50.202.102:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png" group-title="4K超高清", CCTV 16 奥林匹克 4K 
 http://192.168.1.23:4022/rtp/233.50.201.63:5140?fcc=115.233.40.137:8027
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/fenghuangzhongwen.png" group-title="4K超高清", 凤凰中文
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/fenghuangzhongwen.png" group-title="凤凰卫视", 凤凰中文
 http://192.168.1.23:4022/rtp/233.50.202.35:5140?fcc=115.233.40.137:8027
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/fenghuangzixun.png" group-title="4K超高清", 凤凰资讯
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/fenghuangzixun.png" group-title="凤凰卫视", 凤凰资讯
 http://192.168.1.23:4022/rtp/233.50.202.36:5140?fcc=115.233.40.137:8027
 
 ##########################################################################################################################################################################################################
